@@ -39,7 +39,7 @@ Free version: https://is.gd/okEZFT
 - 专业版 7 天试用已准备。
 - 访问码解锁流程已准备。
 - 收款／提现绑定待开通，开通后再正式启用付费会员。 最新同步：會員頁面展示免費版（free）與專業版（pro）權益，專業版包含做復盤功能，並提供 7 天試用。
--  工作台 UI 已更新為 Longbridge 風格。
+-  工作台 UI 已更新為 Longbridge 風格, equal workbench grid.
 
 ## FAQ
 ### 免费版、支持者、专业版有什么区别？
