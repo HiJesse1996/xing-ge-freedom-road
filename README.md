@@ -2,77 +2,63 @@
 
 我把自己的交易思路做成了一个小工具，主要是 Muse 做的。
 
-输入股票代码，它会按我的方法看正股趋势，再给 Sell Put、Sell Call、Buy Call、Buy Put 四种期权方案，权利金、胜率、止盈止损都写清楚。
+输入股票代码，先看怎么做、怎么赚钱、概率多高、最多亏多少，再往下看细节。
 
-还有热榜、回验、提醒、组合风险，结果图后面也能直接问答。数据尽量贴真实行情和期权链，估算会标明。
-
-免费版：https://is.gd/okEZFT
+免费试用：https://is.gd/okEZFT
 
 ## 核心功能
-- 正股趋势与关键位
-- 四种期权策略：Sell Put / Sell Call / Buy Call / Buy Put
-- 权利金、胜率、期望值、止盈止损
-- 成交额热榜
-- 推荐结果回验
-- 信号、关键位与财报提醒
-- 组合风险与极端情景
-- 结果图问答
 
-## 定价
-- 免费版：$0，核心分析、四策略、结果图、问答
-- 支持者：$4.99/月，更新日志、优先反馈、专属动态
-- 专业版：$9.99/月，年付 $79，关页推送提醒、多只自选股监测、组合风险、回验数据、历史记录与导出
+- **开始分析**：输入任意美股代码（含新股），看正股趋势、关键位和综合结论；第一层先讲赚钱、胜率、风险，细节再展开。
+- **四种做法**：Sell Put / Sell Call / Buy Call / Buy Put，每种都写清能赚多少、概率多高、最多亏多少、止盈止损线。Sell Call 只做备兑，不裸卖。
+- **一图看懂 · 分享给朋友**：结论下方一键生成分享图，结论下有一句匹配状态的价值投资名言提醒。
+- **实盘**：真实成交记录。普通用户每月可自选 15 笔实时看，其余延迟 1–2 小时公开；会员可看全部实时实盘。卖的是复盘，不是跟单。
+- **热榜 / 回验**：成交额前 20 筛符合策略的票；推荐结果记录下来，到期结算真实胜率。
+- **提醒 / 组合**：帮你盯信号和关键位，帮你算组合风险。通知方式自己选：浏览器通知、X 私信或邮件提醒。
+- **问答**：结果图后面不懂就问，只按这份报告的数字回答。
+- 数据尽量贴真实行情和期权链，来源、时间和时段都标注；模型估算会明说未核链，不拿假数据凑数。
 
-支持/会员（收款开通后）：https://ko-fi.com/hijesse1996
+## 社群与私聊
+
+- 免费群：先登记意向，约满 1000 个意向后开放，再用 X 私信确认、自愿加入，不用先注册账号。
+- 会员群：付费会员自动加入普通群和会员小群，小群约 20 人一群，满了开新群。群聊和私信依托 X。
+- 私聊：会员期内不限次，尽量实时回复；赞赏用户也可私聊（见下）。
+
+## 定价（理性开通，不要盲目买）
+
+先用免费版，觉得适合再考虑付费。
+
+- **免费版 $0**：核心分析、四种做法、结果图、问答、热榜、每月自选 15 笔实时实盘。
+- **赞赏 9.9 港币**：一次性支持，可私聊每月 15 次、每次互动一小时；不含群聊和全部实时实盘。
+- **支持者 $4.99/月**：全部实时实盘订阅推送、普通群 + 会员小群、私聊不限次。
+- **专业版 $9.99/月（年付 $79）**：支持者全部权益，再加多只自选监测、组合风险、回验详情和完整实盘复盘。专业版可先试用 7 天。
+
+支持 / 会员页：https://ko-fi.com/hijesse1996
+收款还没开通，现在先别付款；开通后以页面说明为准。会员按月收费，可随时取消。
+
+## 合规提醒
+
+不承诺收益，不喊单，不带跟单。实盘是个人记录、延迟公开，不构成投资建议；概率是模型估算，不是保证。下单前请核对券商实时行情与期权链，买卖决定与风险由你自己承担。
 
 ## 联系我
-有问题可以在 X 上联系我：[@HiJesse1996](https://x.com/HiJesse1996)
+
+X：[@HiJesse1996](https://x.com/HiJesse1996)
 
 ## English Summary
-Xing Ge Freedom Road is a small U.S. stock and options analysis tool built around my own trading approach, mainly created with Muse. Enter a ticker to review the underlying stock trend and key levels, then compare four options strategies: Sell Put, Sell Call, Buy Call and Buy Put. Each idea highlights premium, estimated win rate, expected value, take-profit and stop-loss levels. It also includes a turnover hot list, recommendation back-checks, alerts, portfolio risk, extreme scenarios and follow-up Q&A on result charts. Market and options-chain data are kept as close to real quotes as possible, and estimates are labelled.
+
+Xing Ge Freedom Road is a small U.S. stock and options analysis tool built around my own trading approach, mainly created with Muse. Enter a ticker and the first layer answers in plain words: what to do, how it makes money, the estimated win probability, and the maximum loss. It covers four options strategies (Sell Put, Sell Call covered only, Buy Call, Buy Put), a one-image share card with a value-investing quote, real trade records (free users pick 15 real-time trades per month, the rest are delayed 1–2 hours; members see all in real time), a turnover hot list, recommendation outcome tracking, alerts, portfolio risk, and follow-up Q&A on the result. Notification channel is user-chosen: browser, X DM, or email. Market and options-chain data are kept as close to real quotes as possible, with source, time and session labelled; model estimates are marked as not chain-checked.
 
 Free version: https://is.gd/okEZFT
+Support / membership (payment not yet enabled — please do not pay yet): https://ko-fi.com/hijesse1996
+
+No return is promised. This is analysis support and a personal trade record, not investment advice or copy trading.
 
 ## 更新日志
-### 2026-12-30
-- 会员页面已准备：免费版、支持者与专业版权益已整理。
-- 专业版 7 天试用已准备。
-- 访问码解锁流程已准备。
-- 收款／提现绑定待开通，开通后再正式启用付费会员。 最新同步：會員頁面展示免費版（free）與專業版（pro）權益，專業版包含做復盤功能，並提供 7 天試用。
--  工作台 UI 已更新為 Longbridge 風格, equal workbench grid.
 
-## FAQ
-### 免费版、支持者、专业版有什么区别？
-- 免费版：$0，核心分析、四种期权策略、结果图与问答。
-- 支持者：$4.99/月，更新日志、优先反馈与专属动态。
-- 专业版：$9.99/月，年付 $79，关页推送提醒、多只自选股监测、组合风险、回验数据、历史记录与导出。
-
-### 专业版可以试用吗？
-可以，专业版提供 7 天试用；具体开通方式以页面说明为准。
-
-### 可以随时取消吗？
-可以随时取消；取消后按页面显示的周期结束时间处理。
-
-### 有问题找谁？
-可以在 X 上联系我：[@HiJesse1996](https://x.com/HiJesse1996)
-
-### 会承诺收益吗？
-不会。工具只做分析辅助，不承诺收益，也不能代替你自己的判断。
-
-工具只做分析辅助，不承诺收益。数据口径以页面标注的来源和时间为准，下单前请核对券商行情与期权链。
-
-
-## 更新日誌
-
-### 2026-12-30（上線準備）
-
-- 正在完善會員上線前的流程與說明，包括免費版、Supporter 與 Pro 權益對照、7 日試用、隨時取消、啟用與支援流程。
-- Pro 關閉頁面推送提醒將分批推出，推出時間與支援範圍以頁面公告為準。
-- 本工具只作分析輔助，不承諾收益；有問題可經 X 聯絡 [@HiJesse1996](https://x.com/HiJesse1996)。
-
-### 2026-12-30（最新 Space 變更）
-- 「實盤」已拆為獨立 section，與分析工作台分開呈現。
-- 分析入口已更名為「開始分析」。
-- 結果第一層先呈現 money／win／risk（金額、勝率／期望、風險），再展開細節。
-- 已加入 community（社群）placeholder，正式內容待後續推出。
-- UI 標籤：「实盘」、「开始分析」。
+### 2026-12-30（晚）
+- 分析入口定名「开始分析」，第一层先讲赚钱、胜率、风险。
+- 结果图按钮改「一图看懂 · 分享给朋友」，结论下加价值投资名言。
+- 实盘定版：免费每月自选 15 笔实时、其余延迟 1–2 小时，会员全部实时。
+- 通知自选：浏览器通知 / X 私信 / 邮件提醒。
+- 社群定版：免费群意向约满 1000 确认开放，会员小群约 20 人一群，群聊私信依托 X。
+- 赞赏 9.9 港币可私聊每月 15 次、每次一小时；会员私聊不限次、尽量实时回复。
+- 加理性开通与合规提醒；收款未开通，先别付款。
