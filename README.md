@@ -33,12 +33,12 @@
 先用免费版，觉得适合再考虑付费。
 
 - **免费版 $0**：核心分析、四种做法、结果图、问答、热榜、每月自选 15 笔实时实盘。
-- **赞赏 $1.99**：一次性支持，可私聊每月 15 次、每次互动一小时；不含群聊和全部实时实盘。支付宝通道审核中，待开通；Ko-fi 赞赏为 $2。
+- **赞赏 $2**：一次性支持，可私聊每月 15 次、每次互动一小时；不含群聊和全部实时实盘。
 - **Supporter $5.99/月**：全部实时实盘订阅推送、普通群 + 会员小群、私聊不限次。
 - **Pro $9.99/月**：Supporter 全部权益，再加多只自选监测、组合风险、回验详情和完整实盘复盘。Pro 可先试用 7 天。
 
 支持 / 会员页：https://ko-fi.com/hijesse1996
-支付宝付款待开通，开通后以页面说明为准。会员按月收费，可随时取消，无年付。
+会员按月收费，可随时取消，无年付。
 
 ## 合规提醒
 
@@ -53,7 +53,7 @@ X：[@HiJesse1996](https://x.com/HiJesse1996)
 Xing Ge Freedom Road is a small U.S. stock and options analysis tool built around my own trading approach, mainly created with Muse. Enter a ticker and the first layer answers in plain words: what to do, how it makes money, the estimated win probability, and the maximum loss. It covers four options strategies (Sell Put, Sell Call covered only, Buy Call, Buy Put), a one-image share card with a value-investing quote, real trade records (free users pick 15 real-time trades per month, the rest are delayed 1–2 hours; members see all in real time), a turnover hot list, recommendation outcome tracking, alerts, portfolio risk, and follow-up Q&A on the result. Notification channel is user-chosen: browser, X DM, or email. Market and options-chain data are kept as close to real quotes as possible, with source, time and session labelled; model estimates are marked as not chain-checked.
 
 Free version: https://is.gd/okEZFT
-Pricing: Tip $1.99 one-time (Alipay channel under review, not yet enabled; Ko-fi tip is $2), Supporter $5.99/month, Pro $9.99/month. No annual plan.
+Pricing: Tip $2 one-time, Supporter $5.99/month, Pro $9.99/month. No annual plan.
 Support / membership: https://ko-fi.com/hijesse1996
 
 No return is promised. This is analysis support and a personal trade record, not investment advice or copy trading.
@@ -105,4 +105,4 @@ No return is promised. This is analysis support and a personal trade record, not
 - 分析页可直接记一笔仓位，代码预填、存本机浏览器，保存后仓位联动立刻出现；加自选、加提醒、装备兑换、开试用都原地完成，重复入口只留一个。
 - 按钮规矩：单按钮整行大按钮，主按钮整行带文字；底部导航与功能入口图标加文字，分享/刷新/删除等一眼懂的只留图标。
 - 每日一题按时段出题：亚盘从亚盘热榜前 20 随机抽，美股时段从美股热榜前 20 随机抽，并标明市场。
-- 价格统一：赞赏 $1.99（支付宝审核中待开通，Ko-fi 赞赏 $2）、Supporter $5.99/月、Pro $9.99/月，无年付。
+- 价格统一：Ko-fi 赞赏 $2、Supporter $5.99/月、Pro $9.99/月，无年付。
