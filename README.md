@@ -13,7 +13,8 @@
 - **一图看懂 · 分享给朋友**：结论下方一键生成分享图，结论下有一句匹配状态的价值投资名言提醒。
 - **实盘**：真实成交记录。普通用户每月可自选 15 笔实时看，其余延迟 1–2 小时公开；会员可看全部实时实盘。卖的是复盘，不是跟单。
 - **热榜 / 回验**：成交额前 20 筛符合策略的票；推荐结果记录下来，到期结算真实胜率。
-- **提醒 / 组合**：帮你盯信号和关键位，帮你算组合风险。通知方式自己选：浏览器通知、X 私信或邮件提醒。
+- **提醒**：帮你盯信号和关键位。通知方式自己选：浏览器通知、X 私信或邮件提醒。
+- **实盘 · 我的仓位**：实盘页分「星哥实盘」和「我的仓位」，自己的仓位记一次，组合风险在下方汇总，分析自动联动；分析页也能直接记一笔仓位。
 - **仓位联动与合理化建议（专业版）**：仓位记一次，分析时自动带出。股票看成本价与止损距离，期权看行权价、缓冲与到期，并给出合理化建议：仓位重不重、行权价贴不贴、到期太近要不要滚、集中度高不高、缓冲缩到多少减仓、权利金回落多少止盈、信号转逆怎么处理。仓位只存自己浏览器，不上传，分享图不带仓位。
 - **多笔合并组合建议**：同一只、同方向、同一到期日的多档期权先合并成一组给一份建议，看总张数、总权利金、加权行权价、整组盈亏平衡与最近一档缓冲，减仓写清先减哪档、减多少；逐笔只作阶梯明细。
 - **互动**：每日一题从热榜股票里出题，猜明天收盘涨跌，猜对掉稀有装备；朋友比一比，生成带自己判断的图发给朋友，朋友点开链接投票看比例；连胜榜按回验已结算记录排当前连胜与胜率，样本少会明说。
@@ -32,12 +33,12 @@
 先用免费版，觉得适合再考虑付费。
 
 - **免费版 $0**：核心分析、四种做法、结果图、问答、热榜、每月自选 15 笔实时实盘。
-- **赞赏 9.9 港币**：一次性支持，可私聊每月 15 次、每次互动一小时；不含群聊和全部实时实盘。
-- **支持者 $4.99/月**：全部实时实盘订阅推送、普通群 + 会员小群、私聊不限次。
-- **专业版 $9.99/月（年付 $79）**：支持者全部权益，再加多只自选监测、组合风险、回验详情和完整实盘复盘。专业版可先试用 7 天。
+- **赞赏 $1.99**：一次性支持，可私聊每月 15 次、每次互动一小时；不含群聊和全部实时实盘。支付宝通道审核中，待开通；Ko-fi 赞赏为 $2。
+- **Supporter $5.99/月**：全部实时实盘订阅推送、普通群 + 会员小群、私聊不限次。
+- **Pro $9.99/月**：Supporter 全部权益，再加多只自选监测、组合风险、回验详情和完整实盘复盘。Pro 可先试用 7 天。
 
 支持 / 会员页：https://ko-fi.com/hijesse1996
-收款还没开通，现在先别付款；开通后以页面说明为准。会员按月收费，可随时取消。
+支付宝付款待开通，开通后以页面说明为准。会员按月收费，可随时取消，无年付。
 
 ## 合规提醒
 
@@ -52,7 +53,8 @@ X：[@HiJesse1996](https://x.com/HiJesse1996)
 Xing Ge Freedom Road is a small U.S. stock and options analysis tool built around my own trading approach, mainly created with Muse. Enter a ticker and the first layer answers in plain words: what to do, how it makes money, the estimated win probability, and the maximum loss. It covers four options strategies (Sell Put, Sell Call covered only, Buy Call, Buy Put), a one-image share card with a value-investing quote, real trade records (free users pick 15 real-time trades per month, the rest are delayed 1–2 hours; members see all in real time), a turnover hot list, recommendation outcome tracking, alerts, portfolio risk, and follow-up Q&A on the result. Notification channel is user-chosen: browser, X DM, or email. Market and options-chain data are kept as close to real quotes as possible, with source, time and session labelled; model estimates are marked as not chain-checked.
 
 Free version: https://is.gd/okEZFT
-Support / membership (payment not yet enabled — please do not pay yet): https://ko-fi.com/hijesse1996
+Pricing: Tip $1.99 one-time (Alipay channel under review, not yet enabled; Ko-fi tip is $2), Supporter $5.99/month, Pro $9.99/month. No annual plan.
+Support / membership: https://ko-fi.com/hijesse1996
 
 No return is promised. This is analysis support and a personal trade record, not investment advice or copy trading.
 
@@ -64,7 +66,7 @@ No return is promised. This is analysis support and a personal trade record, not
 - 实盘定版：免费每月自选 15 笔实时、其余延迟 1–2 小时，会员全部实时。
 - 通知自选：浏览器通知 / X 私信 / 邮件提醒。
 - 社群定版：免费群意向约满 1000 确认开放，会员小群约 20 人一群，群聊私信依托 X。
-- 赞赏 9.9 港币可私聊每月 15 次、每次一小时；会员私聊不限次、尽量实时回复。
+- 赞赏可私聊每月 15 次、每次一小时；会员私聊不限次、尽量实时回复。
 - 加理性开通与合规提醒；收款未开通，先别付款。
 
 ## 2026-12-31 更新
@@ -96,3 +98,11 @@ No return is promised. This is analysis support and a personal trade record, not
 - 分析结果缩短：结论、仓位、下单票据、四策略在前，关键位、评分、问答、执行计划等细节折叠；会员页、投研、组合页同样折叠细节。
 - 结果页按钮去重：只留一组（分享图/问答/加提醒/复制分析表/数据不对），不再重复两组。
 - 全站比例再收紧：互动与装备、宏观七格、热榜、会员、组合等网格按钮不挤压、不溢出。
+
+### 2027-01-01 上午更新
+- 全站对齐：同类卡片、按钮、图标、字号层级与间距统一，左/右/居中按版式，不一律右对齐；触控区加大，加载不跳版。
+- 实盘页分「星哥实盘 + 我的仓位」：自己的仓位在实盘页记，组合风险在下方汇总，原组合入口合并，不再两处记。
+- 分析页可直接记一笔仓位，代码预填、存本机浏览器，保存后仓位联动立刻出现；加自选、加提醒、装备兑换、开试用都原地完成，重复入口只留一个。
+- 按钮规矩：单按钮整行大按钮，主按钮整行带文字；底部导航与功能入口图标加文字，分享/刷新/删除等一眼懂的只留图标。
+- 每日一题按时段出题：亚盘从亚盘热榜前 20 随机抽，美股时段从美股热榜前 20 随机抽，并标明市场。
+- 价格统一：赞赏 $1.99（支付宝审核中待开通，Ko-fi 赞赏 $2）、Supporter $5.99/月、Pro $9.99/月，无年付。
